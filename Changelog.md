@@ -2,7 +2,7 @@
 
 * Fixed bug that caused the database to delete on Windows 8.
 * Fixed minor issue with folder path in profile for new users.
-* Fixed minor IU issues.
+* Fixed minor UI issues.
 * Corrected some minor issues with wording.
 * Code optimizations and performance improvements.
 * Improved management of languages that have code records assigned to them.

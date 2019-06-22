@@ -1,4 +1,4 @@
-4.0.0 (Not released yet, and not a complete list)
+4.0.0 (Not released yet, and not a complete list):
 
 * Completely rebuilt from scratch using C# instead of the previous VB.Net language.
 * Changed database format to SQLite3 for more portability.

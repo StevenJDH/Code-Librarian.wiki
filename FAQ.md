@@ -4,4 +4,4 @@
 
 **Q: What programming language does this use?**
 
-**A:** The program was built using Visual Basic .Net in Visual Studio 2010 using the 4.5 .Net Framework, but it works on newer IDE versions and frameworks.
+**A:** The program was built using Visual Basic .Net in Visual Studio 2010 with the 4.5 .Net Framework, but now as of version 4, it has been rebuilt using C# in Visual Studio 2019 with the 4.7.2 .Net Framework and Entity Framework 6x.

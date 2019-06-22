@@ -1,3 +1,18 @@
+4.0.0 (Not released yet, and not a complete list)
+
+* Completely rebuilt from scratch using C# instead of the previous VB.Net language.
+* Changed database format to SQLite3 for more portability.
+* New database is now properly normalized.
+* Fixed rare issue with records sometimes becoming corrupt.
+* Removed the compact and repair feature, which was only needed for the Access database.
+* Significantly improved performance in all areas of the program.
+* Fixed the limitation that prevented the pound symbol (#) from being used in titles and filters.
+* Removed the orphaned records filter as this is no longer an issue.
+* Removed the unlisted authors search filter, which can be handled more naturally by unchecking the box.
+* Fixed author and language manager windows maximizing when title bar was double-clicked.
+* Added support for duplicate titles when a different programming language is used.
+* Other general fixes and improvements that are too many to name.
+
 3.0.0:
 
 * Fixed bug that caused the database to delete on Windows 8.

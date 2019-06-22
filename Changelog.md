@@ -34,7 +34,7 @@
 2.0.0:
 
 * Added support for netbooks with smaller screen resolutions.
-* Rebuilt code to work on .Net Framework.
+* Rebuilt code from VB6 to work on .Net Framework.
 * Tons of bug and GUI fixes.
 * Startup time speed increased and other performance improvements.
 * More memory friendly.

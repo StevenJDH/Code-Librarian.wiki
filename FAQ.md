@@ -1,6 +1,6 @@
 **Q: What does the program do?**
 
-**A:** This program stores and organizes your code snippets in any programming language with its easy to use features.
+**A:** This program stores and organizes your code snippets for any programming language with its easy to use features.
 
 **Q: What programming language does this use?**
 

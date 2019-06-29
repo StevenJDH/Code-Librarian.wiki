@@ -1,6 +1,7 @@
 4.0.0 (Not released yet, and not a complete list):
 
 * Completely rebuilt from scratch using C# instead of the previous VB.Net language.
+* Minor updates to the UI design that were a long time coming.
 * Changed database format to SQLite3 for more portability.
 * New database is now properly normalized.
 * Fixed rare issue with records sometimes becoming corrupt.

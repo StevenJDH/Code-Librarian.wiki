@@ -12,6 +12,7 @@
 * Removed the unlisted authors search filter, which can be handled more naturally by unchecking the box.
 * Fixed author and language manager windows maximizing when title bar was double-clicked.
 * Added support for duplicate titles when a different programming language is used.
+* Added auto and manual update checking.
 * Other general fixes and improvements that are too many to name.
 
 3.0.0:
@@ -42,8 +43,8 @@
 * Support for newer Windows operating systems.
 * Now works in a multi-user environment.
 * Slight name change.
-* New extension for database to go with upgraded format.
-* Added backup support for database.
+* New extension for the database to go with the upgraded format.
+* Added backup support for the database.
 * Delete record button easier to access.
 * Now can close an opened database without having to close the program.
 

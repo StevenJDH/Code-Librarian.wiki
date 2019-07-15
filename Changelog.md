@@ -2,6 +2,7 @@
 
 * Completely rebuilt from scratch using C# instead of the previous VB.Net language.
 * Minor updates to the UI design that was a long time coming.
+* New Consolas font to improve code snippet readability.
 * Changed database format to SQLite3 for more portability.
 * New database is now properly normalized.
 * Fixed rare issue with records sometimes becoming corrupt.
@@ -32,7 +33,7 @@
 * Now you can backup/compact/repair manually opened databases.
 * Minor improvements when creating a backup of a database.
 * Microsoft .NET 4.5 now is required.
-* Application can now run on all 32-bit, 64-bit, and ARM Windows systems.
+* Application can now run on all 32-bit and 64-bit Windows systems.
 * Support for Windows 8.
 
 2.0.0:

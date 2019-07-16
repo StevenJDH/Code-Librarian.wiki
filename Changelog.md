@@ -1,4 +1,4 @@
-4.0.0 (Not released yet, and not a complete list):
+4.0.0.19071 (2019-07-16):
 
 * Completely rebuilt from scratch using C# instead of the previous VB.Net language.
 * Minor updates to the UI design that was a long time coming.
